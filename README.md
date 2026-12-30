@@ -1,6 +1,6 @@
 # Kampüs Giriş Güvenlik Sistemi
 
-Algoritmalara Giriş dersi dönem projesi (Şube 2, Grup 29). Konu: ders kitabının Dosyalar bölümündeki 19.29 numaralı soru. Dil: C.
+Algoritmalar ve Programlamaya Giriş dersi dönem projesi (Şube 2, Grup 29). Konu: ders kitabının Dosyalar bölümündeki 19.29 numaralı soru. Dil: C.
 
 Program, kampüse girenlerin numaralarını `girisler.txt` dosyasından okur, denetim rakamını hesaplar ve geçersiz numaraları `gecersiz.txt` dosyasına yazar.
 

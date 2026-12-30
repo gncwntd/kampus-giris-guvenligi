@@ -1,7 +1,7 @@
 /*
  * ============================================================================
  *  KAMPUS GIRIS GUVENLIK SISTEMI
- *  Algoritmalara Giris - Donem Projesi (Kitap sorusu 19.29, Dosyalar)
+ *  Algoritmalar ve Programlamaya Giris - Donem Projesi (Soru 19.29)
  * ----------------------------------------------------------------------------
  *  Ogrenci numarasi a1b1a2b2a3b3-x bicimindedir. Ornek: 104629-1
  *      c1 = a1 + b1      c2 = |a2 - b2|      c3 = a3 * b3
