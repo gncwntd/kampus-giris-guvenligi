@@ -8,12 +8,20 @@ Numara biçimi `a1b1a2b2a3b3-x`. Kural: `(a1+b1 + |a2-b2| + a3*b3) % 10 == x`
 
 ## Çalıştırma
 
+Komutları bu klasörde çalıştırın, `girisler.txt` burada durmalıdır.
+
+**Windows:**
+
 ```
-gcc kampus_giris.c -o kampus_giris
-./kampus_giris
+.\derle.bat
 ```
 
-Windows'ta `kampus_giris.c` dosyasını Dev-C++ veya Code::Blocks ile açıp derleyebilirsiniz. `girisler.txt` programla aynı klasörde olmalıdır.
+**Linux ve Mac:**
+
+```
+make
+./kampus_giris
+```
 
 ## Özellikler
 
@@ -25,10 +33,19 @@ Windows'ta `kampus_giris.c` dosyasını Dev-C++ veya Code::Blocks ile açıp der
 6. HTML rapor
 7. Rastgele test verisi üretme
 
-## Dosyalar
+## Modüller
 
-| Dosya | İçerik |
+| Modül | Görevi |
 |---|---|
-| `kampus_giris.c` | Ana program |
-| `soru_19_29.c` | Sorunun sade çözümü |
-| `girisler.txt` | Örnek giriş verisi (numaralar uydurmadır) |
+| `src/main.c` | Menü döngüsü |
+| `src/islemler` | Menüdeki işlemler, sonuçların gösterilmesi |
+| `src/denetim` | 19.29 kuralı, numaranın çözülmesi ve denetlenmesi |
+| `src/liste` | Büyüyebilen kayıt dizisi, dosya okuma ve yazma |
+| `src/tablo` | Giriş sayılarını tutan hash tablosu |
+| `src/duzeltme` | Hatalı numara için aday üretme |
+| `src/istatistik` | Sayım ve sıralama |
+| `src/guvenlik` | Denetim yöntemlerinin sınanması, Damm algoritması |
+| `src/rapor` | HTML rapor |
+| `src/ekran` | Renk, çubuk grafik, klavye girişi |
+
+`ek/soru_19_29.c` sorunun tek dosyalık sade çözümüdür. `girisler.txt` içindeki numaralar uydurmadır.
